@@ -5,7 +5,7 @@ A full-stack web app where organizations sign up, create events, build a public 
 | | |
 |---|---|
 | **Live demo** | https://eventhub-nohc.onrender.com |
-| **Demo video** | `<PASTE LOOM / YOUTUBE LINK>` |
+| **Demo video** | https://youtu.be/-_ThOdiSRjg |
 | **Repository** | https://github.com/shri2310sti/EventHub |
 
 > Built for the Addon Shareware Private Limited hiring assignment (Event Management & Registration Platform).
@@ -279,7 +279,3 @@ npm test
 Six integration tests run against an in-memory database and cover: signup validation and login, isolation between organizations, form rules, capacity limits and duplicate emails, participant search and CSV export, QR ticket generation, and admin actions (deactivate organization, take down event).
 
 ---
-
-## AI usage
-
-AI tools were used to help build this project, as the assignment permits. I reviewed, ran and tested the code, and I can explain and modify every part of it.
